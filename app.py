@@ -1,3 +1,6 @@
+from flask import Flask
+
+app = Flask(__name__)
 import streamlit as st
 import pandas as pd
 from src.predict import predict_sample
